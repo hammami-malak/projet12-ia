@@ -35,7 +35,8 @@ Deux modèles sont entraînés et comparés : la **régression linéaire** et le
 │   └── test5_lignes_incompletes.xlsx
 └── docs/
     ├── projet12_hammami-malak.pptx              # présentation
-    └── projet12_hammami-malak.pdf
+    ├── projet12_hammami-malak.pdf
+    └── capture1_interface.png ... capture5_erreur.png   # captures d'écran de l'application
 ```
 
 ## 3. Les données
@@ -104,6 +105,28 @@ Puis ouvrir les notebooks du dossier `notebooks/`.
 - Une simple moyenne par type de demande donne aussi une erreur de 1,68 jour : les données suivent des règles claires, faciles à retrouver.
 - Dans ces données simulées, la complexité est la variable la plus importante (91 % de l'importance dans le Random Forest), et le nombre de pièces n'influence pas le délai.
 
+### Captures d'écran de l'application
+
+**1. Interface au démarrage**
+
+![Interface de l'application](docs/capture1_interface.png)
+
+**2. Chargement d'un fichier de demandes**
+
+![Chargement du fichier](docs/capture2_chargement.png)
+
+**3. Résultats de l'entraînement : MAE, RMSE, R² et graphique prédit contre réel**
+
+![Résultats et graphique](docs/capture3_resultats.png)
+
+**4. Exemple de prédiction pour une nouvelle demande**
+
+![Exemple de prédiction](docs/capture4_prediction.png)
+
+**5. Gestion d'une erreur : colonne manquante**
+
+![Message d'erreur](docs/capture5_erreur.png)
+
 ## 8. Tests
 
 Les fichiers du dossier `tests/` servent à vérifier l'application : on les charge un par un, puis on clique sur « Entraîner les modèles ».
@@ -130,3 +153,7 @@ Les fichiers du dossier `tests/` servent à vérifier l'application : on les cha
 - Les données sont **simulées** : les délais sont des valeurs de référence ou supposées, ils ne mesurent pas les retards réels.
 - Dans les données simulées, chaque service a **une seule complexité**. Dans l'application, la complexité se règle à la main, mais une combinaison jamais vue (par exemple une copie conforme de complexité 5) donne un résultat peu fiable.
 - Seulement 3 informations sont utilisées
+
+## 11. Répartition du travail
+
+Projet réalisé individuellement par Hammami Malak : génération des données simulées, analyse, entraînement et comparaison des modèles, développement de l'application Gradio, tests, présentation et documentation.
