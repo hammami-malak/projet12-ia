@@ -7,6 +7,7 @@ Mini-projet d'intelligence artificielle (Sujet 12) — Faculté des Sciences de 
 
 ---
 
+
 ## Sommaire
 
 1. [Objectif](#1-objectif)
