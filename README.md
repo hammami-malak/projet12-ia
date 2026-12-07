@@ -68,7 +68,11 @@ Quand on dépose une demande administrative, on ne sait pas combien de jours ell
 └── docs/
     ├── projet12_hammami-malak.pptx              # présentation
     ├── projet12_hammami-malak.pdf
-    └── capture1_interface.png ... capture5_erreur.png   # captures d'écran de l'application
+    ├── capture1_interface.png                   # capture : interface au démarrage
+    ├── capture2_chargement.png                  # capture : chargement d'un fichier
+    ├── capture3_resultats.png                   # capture : résultats de l'entraînement
+    ├── capture4_prediction.png                  # capture : exemple de prédiction
+    └── capture5_erreur.png                      # capture : gestion d'une erreur
 ```
 
 ## 4. Dataset
@@ -107,7 +111,7 @@ Principe de la simulation :
 
 1. **Lecture du fichier** (CSV ou Excel) avec pandas / openpyxl ; le séparateur (`,` ou `;`) est détecté automatiquement.
 2. **Nettoyage des titres de colonnes** : suppression des accents, des majuscules et des espaces (`Complexité` → `complexite`, `Nb pièces` → `nb_pieces`, `Délai` → `delai`).
-3. **Vérification des colonnes** : si une colonne obligatoire manque, un message d'erreur est affiché (ex. « Colonnes manquantes : delai »).
+3. **Vérification des colonnes** : si une colonne obligatoire manque, un message d'erreur est affiché (par exemple « Colonnes manquantes : delai »).
 4. **Suppression des lignes incomplètes** (valeurs vides) ; leur nombre est affiché à l'utilisateur.
 5. **Encodage de la variable catégorielle `type`** en variables numériques (encodage one-hot) pour que les modèles puissent l'utiliser. <!-- À VÉRIFIER : confirmer la méthode exacte d'encodage utilisée dans le notebook -->
 6. **Séparation train / test** : 80 % / 20 % (`train_test_split` de scikit-learn, graine aléatoire fixée pour que les résultats soient reproductibles).
@@ -119,7 +123,7 @@ Aucune normalisation n'est nécessaire : la régression linéaire et le Random F
 ### 6.1 Régression linéaire (`LinearRegression`)
 
 Modèle de référence, simple et interprétable : il cherche une relation du type
-`délai = a₀ + a₁·variable₁ + a₂·variable₂ + …`
+`délai = a₀ + a₁·variable₁ + a₂·variable₂ + a₃·variable₃ + (une variable pour chacun des 12 types)`
 en minimisant l'erreur quadratique sur les données d'apprentissage.
 
 ### 6.2 Random Forest (`RandomForestRegressor`)
@@ -275,3 +279,4 @@ Les fichiers du dossier `tests/` servent à vérifier l'application : on les cha
 ## 15. Répartition du travail
 
 Projet réalisé **individuellement** par Hammami Malak : génération des données simulées, analyse, entraînement et comparaison des modèles, développement de l'application Gradio, tests, présentation et documentation.
+
