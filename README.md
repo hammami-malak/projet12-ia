@@ -3,6 +3,7 @@
 Mini-projet d'intelligence artificielle (Sujet 12) — Faculté des Sciences de Tunis (FST), année universitaire 2026-2027.
 
 **Réalisé par :** Hammami Malak
+
 **Encadrante :** Ghrissi Imen
 
 ---
