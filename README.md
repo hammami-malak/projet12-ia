@@ -275,7 +275,7 @@ Les fichiers du dossier `tests/` servent à vérifier l'application : on les cha
 
 - Utiliser de **vraies données** d'une administration (avec leurs retards réels).
 - Ajouter d'autres variables (charge du service, période de l'année, etc.).
-- Évaluer avec une **validation croisée** et tester d'autres modèles (par exemple Gradient Boosting).
+- Évaluer avec une **validation croisée**  pour un résultat plus fiable.
 
 ## 15. Répartition du travail
 
